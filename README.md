@@ -27,3 +27,8 @@ Blog Post 7 compares the extra cost of 15 gallons of regular gasoline in Califor
 Blog Post 8 uses three simulation experiments to explain bootstrap distributions, confidence-interval coverage, rejection regions, and p-values. All bottle fills are simulated. See [the article](https://devinshen123.github.io/devinshen123-website/blog/posts/post8/) and [the Python code, executed notebook, and replication instructions](blog/posts/post8/README.md).
 
 Blog Post 9 compares a stock-return model with and without momentum relative to SPY. See [the article](https://devinshen123.github.io/devinshen123-website/blog/posts/post9/) and [the R code, results, and replication instructions](blog/posts/post9/README.md).
+
+
+Blog Post 10 compares two machine-learning algorithms and simple benchmarks for hourly bike rentals. See [the article](https://devinshen123.github.io/devinshen123-website/blog/posts/post10/) and [code, frozen UCI data and reproduction steps](blog/posts/post10/README.md).
+
+Blog Post 11 estimates a Bayesian SVAR of GDP, prices and the short-term Treasury bill rate using historical data. See [the article](https://devinshen123.github.io/devinshen123-website/blog/posts/post11/) and [code, posterior draws, identification assumptions and replication steps](blog/posts/post11/README.md).

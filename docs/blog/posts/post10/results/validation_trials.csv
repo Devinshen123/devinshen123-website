@@ -1,0 +1,9 @@
+model,params,validation_mae,validation_rmse
+forest,"{""max_depth"": 12, ""min_samples_leaf"": 2}",89.30959285265969,116.4098064550947
+forest,"{""max_depth"": 12, ""min_samples_leaf"": 5}",90.9827396539754,116.60346691563832
+forest,"{""max_depth"": null, ""min_samples_leaf"": 2}",65.28475554201374,95.57325844738055
+forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",67.51336439787468,94.59599665517104
+boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}",81.81392356926179,101.9318839176538
+boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15}",81.06011564802331,102.7326630704186
+boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 31}",78.33079001547225,98.94929292331489
+boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 31}",69.08697340810036,90.22778040969719

@@ -22,6 +22,8 @@ project:
     - blog/posts/post7/index.qmd
     - blog/posts/post8/index.qmd
     - blog/posts/post9/index.qmd
+    - blog/posts/post10/index.qmd
+    - blog/posts/post11/index.qmd
 
 website:
   title: "AEDS 6400 Blog"

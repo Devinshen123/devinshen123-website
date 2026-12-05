@@ -1,0 +1,8 @@
+{
+  "source": "Statsmodels macrodata public-domain historical snapshot of FRED data",
+  "url": "https://www.statsmodels.org/stable/datasets/generated/macrodata.html",
+  "original_fred_access": "2009-12-15",
+  "observations": 203,
+  "sha256": "5177f801f220a0c4f5fa4b016081e9a9368e26bd0eaea6b17e4f1b7f215f5be7",
+  "note": "Historical snapshot; not a fresh FRED vintage. Used after current FRED download endpoints timed out."
+}

@@ -1,0 +1,60 @@
+{
+  "data_start": "1960Q1",
+  "data_end": "2007Q4",
+  "raw_quarters": 192,
+  "estimation_quarters": 190,
+  "lags": 2,
+  "variables": [
+    "100 log real GDP",
+    "100 log CPI",
+    "3-month Treasury bill rate (%)"
+  ],
+  "identification": "Recursive GDP, CPI, short rate; shock normalized to +0.25 pp in short rate.",
+  "prior": "Independent Minnesota-style normal coefficients and inverse-Wishart covariance.",
+  "chains": 4,
+  "warmup_per_chain": 1000,
+  "retained_per_chain": 3000,
+  "parameters_monitored": 27,
+  "max_rank_rhat": 1.00022561592969,
+  "min_bulk_ess": 10999.616182464044,
+  "min_tail_ess": 11106.582125070192,
+  "stable_posterior_share": 0.7876666666666666,
+  "unstable_draws_discarded": false,
+  "data_sha256": "5177f801f220a0c4f5fa4b016081e9a9368e26bd0eaea6b17e4f1b7f215f5be7",
+  "horizon_4": {
+    "gdp": [
+      -0.10985788497724232,
+      -0.04813840733123781,
+      0.015648111002527488
+    ],
+    "cpi": [
+      0.10074884540192607,
+      0.18751911351037812,
+      0.27331918488151774
+    ],
+    "rate": [
+      0.17260286649954515,
+      0.20612010586942237,
+      0.24589508780507008
+    ]
+  },
+  "horizon_8": {
+    "gdp": [
+      -0.2271059948869601,
+      -0.1310605261517636,
+      -0.035676268890329786
+    ],
+    "cpi": [
+      0.16202440694189155,
+      0.29978803562579964,
+      0.445067534281024
+    ],
+    "rate": [
+      0.11532539006411402,
+      0.1619150079965832,
+      0.22542395790970055
+    ]
+  },
+  "numpy": "2.5.5",
+  "arviz": "1.3.0"
+}

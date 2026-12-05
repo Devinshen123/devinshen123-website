@@ -1,0 +1,6 @@
+{
+  "posterior_draws": 12000,
+  "companion_power_irf_spot_checks": 150,
+  "all_quantiles_impact_normalization_data_hash_and_diagnostics": "passed",
+  "identified_shock": "Treasury short-rate innovation; not an observed Fed policy surprise"
+}

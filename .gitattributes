@@ -1,0 +1,6 @@
+
+# Preserve frozen analysis inputs and their byte-level checksums.
+/blog/posts/post10/** -text
+/blog/posts/post11/** -text
+/docs/blog/posts/post10/** -text
+/docs/blog/posts/post11/** -text
